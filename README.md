@@ -4,7 +4,7 @@ A tiny Godot prototype with short survival runs: dodge creatures near fixed turr
 
 ## Play
 
-https://pelletiermaxime.github.io/little-last-light-demo/
+https://pelletiermaxime.github.io/little-last-light-web/
 
 Click the game to focus it. During preparation, press **Enter** or click **Start run**. Use **WASD / arrow keys** to move and **Space** to cycle Low, Medium, and High brightness. Higher brightness earns more energy and attracts more creatures.
 
